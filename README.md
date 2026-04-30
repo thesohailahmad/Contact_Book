@@ -18,7 +18,8 @@ A command-line Contact Book application built with Python.
 - OS module
 
 ## 🚀 How to Run
-Contact_book.py
+python Contact_book.py
+
 ## ✅ Validation
 - Name must contain letters only
 - Phone must contain digits only
